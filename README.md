@@ -1,0 +1,1 @@
+Gets the data for every weekly newsletter job
